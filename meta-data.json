@@ -3,916 +3,916 @@
   "source": "STRATZ",
   "bracket": "Divine + Immortal",
   "period": "Last 7 days",
-  "updatedAt": "2026-12-10T03:16:09.417Z",
+  "updatedAt": "2026-12-10T22:59:47.967Z",
   "roles": {
     "carry": [
       {
         "heroId": 67,
-        "matches": 745862,
-        "wins": 399473,
-        "winRate": 53.56
+        "matches": 763100,
+        "wins": 408901,
+        "winRate": 53.58
       },
       {
         "heroId": 42,
-        "matches": 266773,
-        "wins": 142225,
-        "winRate": 53.31
+        "matches": 278437,
+        "wins": 148510,
+        "winRate": 53.34
       },
       {
         "heroId": 12,
-        "matches": 929853,
-        "wins": 493027,
-        "winRate": 53.02
+        "matches": 953645,
+        "wins": 505171,
+        "winRate": 52.97
       },
       {
         "heroId": 32,
-        "matches": 162113,
-        "wins": 85086,
+        "matches": 177416,
+        "wins": 93122,
         "winRate": 52.49
       },
       {
         "heroId": 8,
-        "matches": 1277685,
-        "wins": 668988,
-        "winRate": 52.36
+        "matches": 1305484,
+        "wins": 682504,
+        "winRate": 52.28
       },
       {
         "heroId": 4,
-        "matches": 105898,
-        "wins": 55238,
+        "matches": 110543,
+        "wins": 57660,
         "winRate": 52.16
       },
       {
         "heroId": 54,
-        "matches": 1239003,
-        "wins": 645989,
-        "winRate": 52.14
-      },
-      {
-        "heroId": 36,
-        "matches": 204314,
-        "wins": 106415,
-        "winRate": 52.08
-      },
-      {
-        "heroId": 18,
-        "matches": 862879,
-        "wins": 449189,
-        "winRate": 52.06
+        "matches": 1267377,
+        "wins": 660238,
+        "winRate": 52.09
       },
       {
         "heroId": 56,
-        "matches": 243040,
-        "wins": 126400,
-        "winRate": 52.01
+        "matches": 255152,
+        "wins": 132840,
+        "winRate": 52.06
+      },
+      {
+        "heroId": 36,
+        "matches": 206925,
+        "wins": 107723,
+        "winRate": 52.06
       },
       {
         "heroId": 95,
-        "matches": 157309,
-        "wins": 81817,
-        "winRate": 52.01
+        "matches": 169575,
+        "wins": 88282,
+        "winRate": 52.06
+      },
+      {
+        "heroId": 18,
+        "matches": 906991,
+        "wins": 472116,
+        "winRate": 52.05
       },
       {
         "heroId": 20,
-        "matches": 217587,
-        "wins": 112744,
-        "winRate": 51.82
+        "matches": 221635,
+        "wins": 114883,
+        "winRate": 51.83
       },
       {
         "heroId": 81,
-        "matches": 88191,
-        "wins": 45557,
-        "winRate": 51.66
+        "matches": 92711,
+        "wins": 47951,
+        "winRate": 51.72
       },
       {
         "heroId": 44,
-        "matches": 668219,
-        "wins": 340775,
-        "winRate": 51
-      },
-      {
-        "heroId": 1,
-        "matches": 828486,
-        "wins": 418064,
-        "winRate": 50.46
+        "matches": 703697,
+        "wins": 358432,
+        "winRate": 50.94
       },
       {
         "heroId": 41,
-        "matches": 531091,
-        "wins": 267754,
-        "winRate": 50.42
+        "matches": 558087,
+        "wins": 282059,
+        "winRate": 50.54
       },
       {
         "heroId": 93,
-        "matches": 845448,
-        "wins": 425960,
-        "winRate": 50.38
+        "matches": 878540,
+        "wins": 442375,
+        "winRate": 50.35
+      },
+      {
+        "heroId": 1,
+        "matches": 859841,
+        "wins": 432763,
+        "winRate": 50.33
       },
       {
         "heroId": 21,
-        "matches": 331728,
-        "wins": 166518,
-        "winRate": 50.2
+        "matches": 340890,
+        "wins": 171268,
+        "winRate": 50.24
       },
       {
         "heroId": 89,
-        "matches": 66447,
-        "wins": 33327,
-        "winRate": 50.16
+        "matches": 69031,
+        "wins": 34665,
+        "winRate": 50.22
       },
       {
         "heroId": 70,
-        "matches": 462590,
-        "wins": 231387,
-        "winRate": 50.02
-      },
-      {
-        "heroId": 48,
-        "matches": 1081317,
-        "wins": 539975,
-        "winRate": 49.94
+        "matches": 480048,
+        "wins": 240087,
+        "winRate": 50.01
       },
       {
         "heroId": 49,
-        "matches": 72630,
-        "wins": 36267,
-        "winRate": 49.93
+        "matches": 76288,
+        "wins": 38111,
+        "winRate": 49.96
+      },
+      {
+        "heroId": 48,
+        "matches": 1115339,
+        "wins": 556602,
+        "winRate": 49.9
       },
       {
         "heroId": 35,
-        "matches": 143337,
-        "wins": 70739,
-        "winRate": 49.35
+        "matches": 148088,
+        "wins": 73037,
+        "winRate": 49.32
+      },
+      {
+        "heroId": 114,
+        "matches": 347379,
+        "wins": 171162,
+        "winRate": 49.27
       },
       {
         "heroId": 94,
-        "matches": 147077,
-        "wins": 72185,
+        "matches": 151558,
+        "wins": 74390,
         "winRate": 49.08
       },
       {
         "heroId": 80,
-        "matches": 197729,
-        "wins": 96831,
-        "winRate": 48.97
-      },
-      {
-        "heroId": 114,
-        "matches": 294644,
-        "wins": 143251,
-        "winRate": 48.62
-      },
-      {
-        "heroId": 15,
-        "matches": 88005,
-        "wins": 42674,
-        "winRate": 48.49
+        "matches": 199463,
+        "wins": 97657,
+        "winRate": 48.96
       },
       {
         "heroId": 10,
-        "matches": 345064,
-        "wins": 167175,
-        "winRate": 48.45
+        "matches": 359462,
+        "wins": 174202,
+        "winRate": 48.46
+      },
+      {
+        "heroId": 15,
+        "matches": 90512,
+        "wins": 43836,
+        "winRate": 48.43
       },
       {
         "heroId": 138,
-        "matches": 176999,
-        "wins": 85472,
-        "winRate": 48.29
+        "matches": 183720,
+        "wins": 88896,
+        "winRate": 48.39
       },
       {
         "heroId": 63,
-        "matches": 135959,
-        "wins": 65003,
-        "winRate": 47.81
+        "matches": 144924,
+        "wins": 69590,
+        "winRate": 48.02
       }
     ],
     "mid": [
       {
         "heroId": 136,
-        "matches": 143252,
-        "wins": 80115,
-        "winRate": 55.93
+        "matches": 149632,
+        "wins": 83728,
+        "winRate": 55.96
       },
       {
         "heroId": 82,
-        "matches": 98331,
-        "wins": 54665,
+        "matches": 103203,
+        "wins": 57366,
         "winRate": 55.59
       },
       {
         "heroId": 137,
-        "matches": 110837,
-        "wins": 61130,
-        "winRate": 55.15
+        "matches": 125617,
+        "wins": 68906,
+        "winRate": 54.85
       },
       {
         "heroId": 32,
-        "matches": 171725,
-        "wins": 93475,
-        "winRate": 54.43
+        "matches": 184693,
+        "wins": 100364,
+        "winRate": 54.34
       },
       {
         "heroId": 76,
-        "matches": 837917,
-        "wins": 452702,
-        "winRate": 54.03
+        "matches": 853689,
+        "wins": 460529,
+        "winRate": 53.95
       },
       {
         "heroId": 90,
-        "matches": 284770,
-        "wins": 153188,
-        "winRate": 53.79
+        "matches": 288967,
+        "wins": 155244,
+        "winRate": 53.72
       },
       {
         "heroId": 110,
-        "matches": 103527,
-        "wins": 55529,
-        "winRate": 53.64
+        "matches": 105622,
+        "wins": 56595,
+        "winRate": 53.58
       },
       {
         "heroId": 113,
-        "matches": 280180,
-        "wins": 149847,
-        "winRate": 53.48
+        "matches": 290675,
+        "wins": 155375,
+        "winRate": 53.45
       },
       {
         "heroId": 49,
-        "matches": 346303,
-        "wins": 182706,
-        "winRate": 52.76
+        "matches": 354857,
+        "wins": 186955,
+        "winRate": 52.68
       },
       {
         "heroId": 74,
-        "matches": 1369392,
-        "wins": 719852,
-        "winRate": 52.57
+        "matches": 1411728,
+        "wins": 741197,
+        "winRate": 52.5
       },
       {
         "heroId": 107,
-        "matches": 344917,
-        "wins": 180180,
-        "winRate": 52.24
+        "matches": 348187,
+        "wins": 181771,
+        "winRate": 52.2
       },
       {
         "heroId": 93,
-        "matches": 151550,
-        "wins": 78518,
-        "winRate": 51.81
+        "matches": 158099,
+        "wins": 81836,
+        "winRate": 51.76
       },
       {
         "heroId": 52,
-        "matches": 167148,
-        "wins": 86586,
-        "winRate": 51.8
+        "matches": 171921,
+        "wins": 88965,
+        "winRate": 51.75
       },
       {
         "heroId": 88,
-        "matches": 142818,
-        "wins": 73746,
-        "winRate": 51.64
+        "matches": 146049,
+        "wins": 75335,
+        "winRate": 51.58
       },
       {
         "heroId": 7,
-        "matches": 448771,
-        "wins": 231073,
-        "winRate": 51.49
+        "matches": 481802,
+        "wins": 248412,
+        "winRate": 51.56
       },
       {
         "heroId": 61,
-        "matches": 76945,
-        "wins": 39277,
-        "winRate": 51.05
-      },
-      {
-        "heroId": 128,
-        "matches": 336909,
-        "wins": 171766,
-        "winRate": 50.98
-      },
-      {
-        "heroId": 14,
-        "matches": 237024,
-        "wins": 120502,
-        "winRate": 50.84
+        "matches": 82620,
+        "wins": 42317,
+        "winRate": 51.22
       },
       {
         "heroId": 56,
-        "matches": 85802,
-        "wins": 43618,
-        "winRate": 50.84
+        "matches": 90211,
+        "wins": 45922,
+        "winRate": 50.91
+      },
+      {
+        "heroId": 128,
+        "matches": 340617,
+        "wins": 173358,
+        "winRate": 50.9
       },
       {
         "heroId": 97,
-        "matches": 249534,
-        "wins": 126687,
-        "winRate": 50.77
+        "matches": 262949,
+        "wins": 133689,
+        "winRate": 50.84
+      },
+      {
+        "heroId": 14,
+        "matches": 247011,
+        "wins": 125345,
+        "winRate": 50.74
       },
       {
         "heroId": 106,
-        "matches": 843562,
-        "wins": 424950,
-        "winRate": 50.38
+        "matches": 857627,
+        "wins": 431931,
+        "winRate": 50.36
       },
       {
         "heroId": 114,
-        "matches": 141943,
-        "wins": 71199,
-        "winRate": 50.16
-      },
-      {
-        "heroId": 34,
-        "matches": 401018,
-        "wins": 201060,
-        "winRate": 50.14
-      },
-      {
-        "heroId": 28,
-        "matches": 77027,
-        "wins": 38589,
-        "winRate": 50.1
+        "matches": 152068,
+        "wins": 76562,
+        "winRate": 50.35
       },
       {
         "heroId": 16,
-        "matches": 154600,
-        "wins": 76977,
-        "winRate": 49.79
+        "matches": 186110,
+        "wins": 93443,
+        "winRate": 50.21
+      },
+      {
+        "heroId": 34,
+        "matches": 410945,
+        "wins": 205928,
+        "winRate": 50.11
+      },
+      {
+        "heroId": 28,
+        "matches": 79281,
+        "wins": 39719,
+        "winRate": 50.1
       },
       {
         "heroId": 126,
-        "matches": 427991,
-        "wins": 212817,
-        "winRate": 49.72
+        "matches": 451733,
+        "wins": 224738,
+        "winRate": 49.75
       },
       {
         "heroId": 84,
-        "matches": 94446,
-        "wins": 46804,
+        "matches": 97781,
+        "wins": 48463,
         "winRate": 49.56
       },
       {
         "heroId": 101,
-        "matches": 121623,
-        "wins": 60116,
-        "winRate": 49.43
-      },
-      {
-        "heroId": 25,
-        "matches": 1099435,
-        "wins": 543103,
-        "winRate": 49.4
+        "matches": 125767,
+        "wins": 62221,
+        "winRate": 49.47
       },
       {
         "heroId": 21,
-        "matches": 278495,
-        "wins": 137428,
-        "winRate": 49.35
+        "matches": 287967,
+        "wins": 142261,
+        "winRate": 49.4
+      },
+      {
+        "heroId": 23,
+        "matches": 142729,
+        "wins": 70488,
+        "winRate": 49.39
       }
     ],
     "offlane": [
       {
         "heroId": 33,
-        "matches": 285727,
-        "wins": 161786,
-        "winRate": 56.62
+        "matches": 290846,
+        "wins": 164407,
+        "winRate": 56.53
       },
       {
         "heroId": 92,
-        "matches": 80504,
-        "wins": 44413,
-        "winRate": 55.17
-      },
-      {
-        "heroId": 57,
-        "matches": 110131,
-        "wins": 58345,
-        "winRate": 52.98
+        "matches": 83946,
+        "wins": 46405,
+        "winRate": 55.28
       },
       {
         "heroId": 102,
-        "matches": 131788,
-        "wins": 69784,
-        "winRate": 52.95
+        "matches": 166245,
+        "wins": 88914,
+        "winRate": 53.48
+      },
+      {
+        "heroId": 57,
+        "matches": 136672,
+        "wins": 72987,
+        "winRate": 53.4
       },
       {
         "heroId": 60,
-        "matches": 759811,
-        "wins": 401843,
-        "winRate": 52.89
+        "matches": 781906,
+        "wins": 413446,
+        "winRate": 52.88
       },
       {
         "heroId": 42,
-        "matches": 429877,
-        "wins": 227107,
-        "winRate": 52.83
+        "matches": 446121,
+        "wins": 235604,
+        "winRate": 52.81
       },
       {
         "heroId": 14,
-        "matches": 524519,
-        "wins": 276832,
-        "winRate": 52.78
+        "matches": 541878,
+        "wins": 285503,
+        "winRate": 52.69
       },
       {
         "heroId": 93,
-        "matches": 60152,
-        "wins": 31474,
-        "winRate": 52.32
+        "matches": 62752,
+        "wins": 32794,
+        "winRate": 52.26
       },
       {
         "heroId": 104,
-        "matches": 832912,
-        "wins": 434189,
-        "winRate": 52.13
+        "matches": 857716,
+        "wins": 446448,
+        "winRate": 52.05
       },
       {
         "heroId": 135,
-        "matches": 862187,
-        "wins": 448905,
-        "winRate": 52.07
+        "matches": 883448,
+        "wins": 459712,
+        "winRate": 52.04
       },
       {
         "heroId": 78,
-        "matches": 218420,
-        "wins": 113412,
-        "winRate": 51.92
+        "matches": 226817,
+        "wins": 117844,
+        "winRate": 51.96
       },
       {
         "heroId": 20,
-        "matches": 123470,
-        "wins": 64110,
-        "winRate": 51.92
+        "matches": 126655,
+        "wins": 65812,
+        "winRate": 51.96
       },
       {
         "heroId": 136,
-        "matches": 67332,
-        "wins": 34900,
-        "winRate": 51.83
+        "matches": 70069,
+        "wins": 36386,
+        "winRate": 51.93
       },
       {
         "heroId": 49,
-        "matches": 487793,
-        "wins": 251935,
-        "winRate": 51.65
+        "matches": 500259,
+        "wins": 257966,
+        "winRate": 51.57
       },
       {
         "heroId": 77,
-        "matches": 160175,
-        "wins": 82432,
-        "winRate": 51.46
-      },
-      {
-        "heroId": 110,
-        "matches": 134249,
-        "wins": 69036,
-        "winRate": 51.42
+        "matches": 173106,
+        "wins": 89269,
+        "winRate": 51.57
       },
       {
         "heroId": 88,
-        "matches": 65554,
-        "wins": 33689,
+        "matches": 67613,
+        "wins": 34746,
         "winRate": 51.39
       },
       {
         "heroId": 55,
-        "matches": 558921,
-        "wins": 286948,
-        "winRate": 51.34
+        "matches": 571562,
+        "wins": 293488,
+        "winRate": 51.35
+      },
+      {
+        "heroId": 110,
+        "matches": 136890,
+        "wins": 70295,
+        "winRate": 51.35
       },
       {
         "heroId": 21,
-        "matches": 236533,
-        "wins": 120958,
+        "matches": 244145,
+        "wins": 124844,
         "winRate": 51.14
       },
       {
         "heroId": 15,
-        "matches": 264727,
-        "wins": 134716,
-        "winRate": 50.89
+        "matches": 272662,
+        "wins": 138688,
+        "winRate": 50.86
       },
       {
         "heroId": 107,
-        "matches": 97182,
-        "wins": 49314,
-        "winRate": 50.74
-      },
-      {
-        "heroId": 7,
-        "matches": 366277,
-        "wins": 185741,
+        "matches": 98441,
+        "wins": 49924,
         "winRate": 50.71
       },
       {
-        "heroId": 23,
-        "matches": 208934,
-        "wins": 105763,
-        "winRate": 50.62
+        "heroId": 7,
+        "matches": 380214,
+        "wins": 192724,
+        "winRate": 50.69
       },
       {
-        "heroId": 137,
-        "matches": 255444,
-        "wins": 128901,
-        "winRate": 50.46
+        "heroId": 23,
+        "matches": 220927,
+        "wins": 111920,
+        "winRate": 50.66
+      },
+      {
+        "heroId": 126,
+        "matches": 59766,
+        "wins": 30101,
+        "winRate": 50.36
       },
       {
         "heroId": 81,
-        "matches": 134728,
-        "wins": 67863,
-        "winRate": 50.37
+        "matches": 138936,
+        "wins": 69959,
+        "winRate": 50.35
+      },
+      {
+        "heroId": 137,
+        "matches": 276754,
+        "wins": 139308,
+        "winRate": 50.34
       },
       {
         "heroId": 97,
-        "matches": 588296,
-        "wins": 294881,
-        "winRate": 50.12
-      },
-      {
-        "heroId": 36,
-        "matches": 467695,
-        "wins": 232942,
-        "winRate": 49.81
+        "matches": 616851,
+        "wins": 309258,
+        "winRate": 50.13
       },
       {
         "heroId": 69,
-        "matches": 599625,
-        "wins": 298539,
-        "winRate": 49.79
+        "matches": 614758,
+        "wins": 305858,
+        "winRate": 49.75
+      },
+      {
+        "heroId": 36,
+        "matches": 475891,
+        "wins": 236739,
+        "winRate": 49.75
       },
       {
         "heroId": 84,
-        "matches": 153816,
-        "wins": 76178,
-        "winRate": 49.53
-      },
-      {
-        "heroId": 96,
-        "matches": 557506,
-        "wins": 274844,
-        "winRate": 49.3
+        "matches": 159163,
+        "wins": 78805,
+        "winRate": 49.51
       }
     ],
     "support": [
       {
         "heroId": 62,
-        "matches": 669249,
-        "wins": 375015,
-        "winRate": 56.04
+        "matches": 686364,
+        "wins": 384075,
+        "winRate": 55.96
       },
       {
         "heroId": 88,
-        "matches": 492529,
-        "wins": 265595,
-        "winRate": 53.92
-      },
-      {
-        "heroId": 71,
-        "matches": 904851,
-        "wins": 475468,
-        "winRate": 52.55
+        "matches": 514329,
+        "wins": 277474,
+        "winRate": 53.95
       },
       {
         "heroId": 121,
-        "matches": 310377,
-        "wins": 162669,
-        "winRate": 52.41
+        "matches": 327421,
+        "wins": 171744,
+        "winRate": 52.45
+      },
+      {
+        "heroId": 71,
+        "matches": 932780,
+        "wins": 488939,
+        "winRate": 52.42
       },
       {
         "heroId": 7,
-        "matches": 415358,
-        "wins": 215176,
-        "winRate": 51.8
-      },
-      {
-        "heroId": 45,
-        "matches": 140917,
-        "wins": 72989,
-        "winRate": 51.8
+        "matches": 430696,
+        "wins": 223312,
+        "winRate": 51.85
       },
       {
         "heroId": 111,
-        "matches": 78964,
-        "wins": 40887,
-        "winRate": 51.78
+        "matches": 81861,
+        "wins": 42383,
+        "winRate": 51.77
       },
       {
         "heroId": 31,
-        "matches": 235017,
-        "wins": 121576,
-        "winRate": 51.73
+        "matches": 244659,
+        "wins": 126614,
+        "winRate": 51.75
       },
       {
-        "heroId": 20,
-        "matches": 168402,
-        "wins": 86955,
-        "winRate": 51.64
+        "heroId": 45,
+        "matches": 147838,
+        "wins": 76509,
+        "winRate": 51.75
       },
       {
         "heroId": 27,
-        "matches": 275644,
-        "wins": 142265,
-        "winRate": 51.61
+        "matches": 286178,
+        "wins": 147832,
+        "winRate": 51.66
+      },
+      {
+        "heroId": 20,
+        "matches": 174452,
+        "wins": 90098,
+        "winRate": 51.65
       },
       {
         "heroId": 3,
-        "matches": 96573,
-        "wins": 49722,
+        "matches": 99433,
+        "wins": 51196,
         "winRate": 51.49
       },
       {
         "heroId": 9,
-        "matches": 724168,
-        "wins": 370253,
-        "winRate": 51.13
+        "matches": 739782,
+        "wins": 378195,
+        "winRate": 51.12
       },
       {
         "heroId": 22,
-        "matches": 478706,
-        "wins": 244024,
-        "winRate": 50.98
+        "matches": 492999,
+        "wins": 251265,
+        "winRate": 50.97
       },
       {
         "heroId": 105,
-        "matches": 516422,
-        "wins": 262439,
-        "winRate": 50.82
-      },
-      {
-        "heroId": 85,
-        "matches": 273219,
-        "wins": 138107,
-        "winRate": 50.55
-      },
-      {
-        "heroId": 110,
-        "matches": 201030,
-        "wins": 101602,
-        "winRate": 50.54
-      },
-      {
-        "heroId": 87,
-        "matches": 180373,
-        "wins": 91124,
-        "winRate": 50.52
+        "matches": 530285,
+        "wins": 269622,
+        "winRate": 50.84
       },
       {
         "heroId": 50,
-        "matches": 74200,
-        "wins": 37480,
+        "matches": 79939,
+        "wins": 40532,
+        "winRate": 50.7
+      },
+      {
+        "heroId": 87,
+        "matches": 188710,
+        "wins": 95565,
+        "winRate": 50.64
+      },
+      {
+        "heroId": 85,
+        "matches": 281237,
+        "wins": 142211,
+        "winRate": 50.57
+      },
+      {
+        "heroId": 110,
+        "matches": 206021,
+        "wins": 104057,
         "winRate": 50.51
       },
       {
         "heroId": 112,
-        "matches": 156828,
-        "wins": 79117,
-        "winRate": 50.45
+        "matches": 161881,
+        "wins": 81722,
+        "winRate": 50.48
       },
       {
         "heroId": 5,
-        "matches": 197969,
-        "wins": 99795,
-        "winRate": 50.41
+        "matches": 206036,
+        "wins": 103925,
+        "winRate": 50.44
       },
       {
         "heroId": 119,
-        "matches": 401880,
-        "wins": 202528,
+        "matches": 415857,
+        "wins": 209603,
         "winRate": 50.4
       },
       {
-        "heroId": 86,
-        "matches": 1293585,
-        "wins": 651270,
-        "winRate": 50.35
+        "heroId": 68,
+        "matches": 170723,
+        "wins": 86000,
+        "winRate": 50.37
       },
       {
-        "heroId": 68,
-        "matches": 158934,
-        "wins": 79919,
-        "winRate": 50.28
+        "heroId": 86,
+        "matches": 1337460,
+        "wins": 673289,
+        "winRate": 50.34
       },
       {
         "heroId": 91,
-        "matches": 74293,
-        "wins": 37285,
-        "winRate": 50.19
+        "matches": 76378,
+        "wins": 38324,
+        "winRate": 50.18
       },
       {
         "heroId": 51,
-        "matches": 174831,
-        "wins": 87565,
-        "winRate": 50.09
+        "matches": 179965,
+        "wins": 90172,
+        "winRate": 50.11
       },
       {
         "heroId": 30,
-        "matches": 251560,
-        "wins": 125507,
+        "matches": 262319,
+        "wins": 130873,
         "winRate": 49.89
       },
       {
         "heroId": 107,
-        "matches": 226370,
-        "wins": 112880,
-        "winRate": 49.87
+        "matches": 231356,
+        "wins": 115273,
+        "winRate": 49.82
       },
       {
         "heroId": 74,
-        "matches": 312849,
-        "wins": 155728,
-        "winRate": 49.78
-      },
-      {
-        "heroId": 90,
-        "matches": 136717,
-        "wins": 67966,
-        "winRate": 49.71
+        "matches": 323800,
+        "wins": 161156,
+        "winRate": 49.77
       },
       {
         "heroId": 75,
-        "matches": 245709,
-        "wins": 122005,
-        "winRate": 49.65
+        "matches": 256556,
+        "wins": 127596,
+        "winRate": 49.73
+      },
+      {
+        "heroId": 90,
+        "matches": 139068,
+        "wins": 69144,
+        "winRate": 49.72
       }
     ],
     "hardSupport": [
       {
         "heroId": 57,
-        "matches": 86190,
-        "wins": 46632,
-        "winRate": 54.1
+        "matches": 89680,
+        "wins": 48555,
+        "winRate": 54.14
       },
       {
         "heroId": 50,
-        "matches": 351240,
-        "wins": 186959,
-        "winRate": 53.23
+        "matches": 378208,
+        "wins": 201648,
+        "winRate": 53.32
       },
       {
         "heroId": 62,
-        "matches": 115323,
-        "wins": 60849,
-        "winRate": 52.76
+        "matches": 118187,
+        "wins": 62267,
+        "winRate": 52.69
       },
       {
         "heroId": 102,
-        "matches": 136114,
-        "wins": 71442,
-        "winRate": 52.49
-      },
-      {
-        "heroId": 121,
-        "matches": 382884,
-        "wins": 200662,
-        "winRate": 52.41
+        "matches": 142535,
+        "wins": 74914,
+        "winRate": 52.56
       },
       {
         "heroId": 111,
-        "matches": 346685,
-        "wins": 181640,
-        "winRate": 52.39
+        "matches": 358608,
+        "wins": 188020,
+        "winRate": 52.43
       },
       {
         "heroId": 88,
-        "matches": 126330,
-        "wins": 66183,
-        "winRate": 52.39
+        "matches": 131360,
+        "wins": 68840,
+        "winRate": 52.41
+      },
+      {
+        "heroId": 121,
+        "matches": 403023,
+        "wins": 211199,
+        "winRate": 52.4
       },
       {
         "heroId": 31,
-        "matches": 750314,
-        "wins": 391860,
+        "matches": 777558,
+        "wins": 406083,
         "winRate": 52.23
       },
       {
         "heroId": 91,
-        "matches": 204786,
-        "wins": 106009,
-        "winRate": 51.77
+        "matches": 210163,
+        "wins": 108659,
+        "winRate": 51.7
       },
       {
         "heroId": 27,
-        "matches": 638853,
-        "wins": 330053,
-        "winRate": 51.66
-      },
-      {
-        "heroId": 45,
-        "matches": 131231,
-        "wins": 67732,
-        "winRate": 51.61
+        "matches": 661128,
+        "wins": 341682,
+        "winRate": 51.68
       },
       {
         "heroId": 112,
-        "matches": 518478,
-        "wins": 267475,
-        "winRate": 51.59
+        "matches": 531339,
+        "wins": 273967,
+        "winRate": 51.56
       },
       {
         "heroId": 20,
-        "matches": 204468,
-        "wins": 105367,
-        "winRate": 51.53
+        "matches": 211390,
+        "wins": 108994,
+        "winRate": 51.56
+      },
+      {
+        "heroId": 45,
+        "matches": 136885,
+        "wins": 70584,
+        "winRate": 51.56
       },
       {
         "heroId": 87,
-        "matches": 670578,
-        "wins": 343945,
-        "winRate": 51.29
+        "matches": 695947,
+        "wins": 357078,
+        "winRate": 51.31
+      },
+      {
+        "heroId": 66,
+        "matches": 51820,
+        "wins": 26551,
+        "winRate": 51.24
       },
       {
         "heroId": 3,
-        "matches": 220192,
-        "wins": 112580,
-        "winRate": 51.13
+        "matches": 224864,
+        "wins": 114938,
+        "winRate": 51.11
       },
       {
         "heroId": 110,
-        "matches": 134406,
-        "wins": 68609,
-        "winRate": 51.05
-      },
-      {
-        "heroId": 71,
-        "matches": 171472,
-        "wins": 87482,
-        "winRate": 51.02
+        "matches": 137976,
+        "wins": 70415,
+        "winRate": 51.03
       },
       {
         "heroId": 9,
-        "matches": 410257,
-        "wins": 209106,
-        "winRate": 50.97
+        "matches": 418152,
+        "wins": 213093,
+        "winRate": 50.96
       },
       {
         "heroId": 83,
-        "matches": 309939,
-        "wins": 157754,
-        "winRate": 50.9
-      },
-      {
-        "heroId": 155,
-        "matches": 56235,
-        "wins": 28608,
-        "winRate": 50.87
-      },
-      {
-        "heroId": 22,
-        "matches": 234939,
-        "wins": 119500,
+        "matches": 312458,
+        "wins": 158912,
         "winRate": 50.86
       },
       {
+        "heroId": 22,
+        "matches": 242448,
+        "wins": 123284,
+        "winRate": 50.85
+      },
+      {
+        "heroId": 71,
+        "matches": 176812,
+        "wins": 89890,
+        "winRate": 50.84
+      },
+      {
+        "heroId": 155,
+        "matches": 57912,
+        "wins": 29427,
+        "winRate": 50.81
+      },
+      {
         "heroId": 30,
-        "matches": 715964,
-        "wins": 363455,
-        "winRate": 50.76
+        "matches": 746668,
+        "wins": 378919,
+        "winRate": 50.75
       },
       {
         "heroId": 105,
-        "matches": 353770,
-        "wins": 179393,
-        "winRate": 50.71
+        "matches": 363913,
+        "wins": 184416,
+        "winRate": 50.68
       },
       {
         "heroId": 86,
-        "matches": 590223,
-        "wins": 297744,
-        "winRate": 50.45
+        "matches": 610982,
+        "wins": 308036,
+        "winRate": 50.42
       },
       {
         "heroId": 68,
-        "matches": 368429,
-        "wins": 185469,
-        "winRate": 50.34
+        "matches": 395383,
+        "wins": 199263,
+        "winRate": 50.4
       },
       {
         "heroId": 7,
-        "matches": 106458,
-        "wins": 53540,
-        "winRate": 50.29
+        "matches": 110704,
+        "wins": 55633,
+        "winRate": 50.25
       },
       {
         "heroId": 119,
-        "matches": 304747,
-        "wins": 153109,
-        "winRate": 50.24
+        "matches": 315611,
+        "wins": 158494,
+        "winRate": 50.22
       },
       {
         "heroId": 5,
-        "matches": 729930,
-        "wins": 365588,
-        "winRate": 50.09
+        "matches": 754200,
+        "wins": 377901,
+        "winRate": 50.11
       },
       {
         "heroId": 75,
-        "matches": 378985,
-        "wins": 189441,
-        "winRate": 49.99
-      },
-      {
-        "heroId": 85,
-        "matches": 506469,
-        "wins": 252994,
-        "winRate": 49.95
+        "matches": 394721,
+        "wins": 197544,
+        "winRate": 50.05
       }
     ]
   }
